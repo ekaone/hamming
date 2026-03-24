@@ -1,7 +1,5 @@
 # @ekaone/hamming
 
-## ⚠️ Under active development - Not released yet
-
 Hamming distance utilities and LSH binary projection for TypeScript.
 Zero dependencies. Works in Node.js, Bun, Deno, and Edge runtimes.
 

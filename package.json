@@ -1,6 +1,6 @@
 {
   "name": "@ekaone/hamming",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "description": "Hamming distance utilities and LSH binary projection for TypeScript",
   "keywords": [
     "hamming",
